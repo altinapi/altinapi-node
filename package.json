@@ -1,0 +1,112 @@
+{
+  "name": "altinapi",
+  "version": "0.1.0",
+  "description": "Harem Altın ile aynı fiyat verisi — Türkiye'nin gerçek zamanlı altın, döviz, gümüş ve platin fiyat API'si. REST + WebSocket. Bağımsız servis, Harem Altın ile organik bağı yoktur.",
+  "keywords": [
+    "altin",
+    "altinapi",
+    "altin-api",
+    "altin-fiyat",
+    "altin-fiyat-api",
+    "altin-fiyatlari",
+    "altin-fiyatlari-api",
+    "harem",
+    "harem-api",
+    "harem-altin",
+    "harem-altin-api",
+    "harem-altin-fiyat",
+    "harem-altin-canli",
+    "harem-altin-alternatif",
+    "harem-altin-benzeri",
+    "doviz",
+    "doviz-api",
+    "doviz-fiyat",
+    "doviz-fiyat-api",
+    "doviz-kuru",
+    "doviz-kuru-api",
+    "canli-doviz",
+    "gram-altin",
+    "gram-altin-api",
+    "gram-altin-fiyat",
+    "ceyrek-altin",
+    "ceyrek-altin-api",
+    "yarim-altin",
+    "tam-altin",
+    "ata-altin",
+    "sarrafiye",
+    "sarrafiye-api",
+    "kuyumcu",
+    "kuyumcu-yazilim",
+    "ons-altin",
+    "kapali-carsi",
+    "canli-altin",
+    "canli-altin-fiyat",
+    "gercek-zamanli-altin",
+    "anlik-altin",
+    "anlik-doviz",
+    "usdtry",
+    "eurtry",
+    "gbptry",
+    "turk-lirasi",
+    "tl-api",
+    "turkiye-altin",
+    "turkiye-finans",
+    "gumus-fiyat",
+    "platin-fiyat",
+    "paladyum-fiyat",
+    "gold-price",
+    "gold-price-api",
+    "turkish-gold-api",
+    "turkey-forex-api",
+    "forex",
+    "forex-api",
+    "websocket",
+    "socket.io",
+    "real-time",
+    "finance",
+    "trading",
+    "fintech"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "tsup": "^8.0.2",
+    "typescript": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/altinapi/altinapi-node.git"
+  },
+  "homepage": "https://altinapi.com",
+  "bugs": {
+    "url": "https://github.com/altinapi/altinapi-node/issues"
+  },
+  "license": "MIT",
+  "author": "altinapi <support@altinapi.com> (https://altinapi.com)"
+}
